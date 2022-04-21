@@ -12,7 +12,7 @@ The charts and alerts configured are:
  - Disc opcupation % 
     - *Alert*: Disc ocupation is higher than 85%
 
-All the alerts are sending to Zulip channel.
+All alerts are sended to Zulip channel.
 
 
 #### Som Connexió
