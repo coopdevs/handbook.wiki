@@ -6,6 +6,6 @@ The odoo_release should also be removed since it depends on python's version.
 It is under the path ```/opt/odoo_releases```.
 
 Here the example commands, using -rf in order to force delete all the content of the folders:
-```rm -rf 3.7.13/ odoo/`` 
+```rm -rf 3.7.13/ odoo/```   
 ```rm -rf odoo_12.0.12.0_2022-04-04.tar.gz```
-This procedure should be made manually until we integrate it to odoo-provisioning.
+This procedure should be made manually until we integrate it to odoo-role.
