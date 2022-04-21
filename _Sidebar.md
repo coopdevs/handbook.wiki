@@ -83,6 +83,7 @@
 * [[Monitoring alarms]]
 * [[Useful commands]]
 * [[Recuperar una máquina Hetzner sin acceso por SSH]]
+* [[On dutty alerting]]
 
 **Discourse**
 * [[Discourse Management]]
