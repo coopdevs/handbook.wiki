@@ -6,3 +6,6 @@ Before start with the process read installation instructions on monitor-provisio
     - ansible-playbook playbooks/provision.yml --limit=production --ask-vault-pass
 - Go to grafana to manually generate the alert
     - TODO
+---
+
+[Backup monitoring](https://github.com/coopdevs/handbook/wiki/Backup-Monitoring)
