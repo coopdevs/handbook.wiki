@@ -32,6 +32,7 @@ Cal tenir una agenda clara pels primers dies i comunicar-ho a la treballadora, e
  * Veure si cal material ara mateix per començar a treballar
  * Si vol sumar-se a formacions continues (Anglès)
  * Espai de treball
+ * Explicar com funciona el trackeig de temps, sobretot quina idea té el projecte Inbox (hores de revisar mail, pensar quue has de fer i canvi de context) 
 
 Nota: una reunió de 2h el primer dia hauria de ser suficient
 
