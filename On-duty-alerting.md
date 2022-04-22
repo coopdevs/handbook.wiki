@@ -16,6 +16,7 @@ All alerts are sent to Zulip channel.
 
 #### Stopping and activating alerts
 Every chart has inside all the instances that have to be monitored in the the *Metrics browser* formula. If you want to **stop an alert** for one instance you have to modify the chart and remove the instance from the *Metrics browser* formula. When you want to reactivate the alert you have to add the instance into the *Metrics browser* formula. 
+
 Be careful, If you stop an alert from the general alert menu you will stop the alert for all instances.
 
 
