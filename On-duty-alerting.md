@@ -11,6 +11,8 @@ The charts and alerts configured are:
     - *Alert*: Certificate expires in less than 4 days
  - Disc occupation % 
     - *Alert*: Disc occupation is higher than 85%
+ - Disc occupation (free space) 
+    - *Alert*: There are less than 2 GB of free space
 
 All alerts are sent to Zulip channel.
 
