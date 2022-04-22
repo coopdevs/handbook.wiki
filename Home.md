@@ -69,7 +69,7 @@ Welcome to the Coopdevs Handbook wiki!
 * [[Recuperar una máquina Hetzner sin acceso por SSH]]
 * [[Configure gmail with ansible-msmtp-mailer ]]
 * [[Access to Blackbox Exporter UI]]
-* [[On dutty alerting]]
+* [[On duty alerting]]
 
 ## Odoo
 
