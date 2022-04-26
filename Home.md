@@ -98,6 +98,7 @@ Welcome to the Coopdevs Handbook wiki!
   * [[Execute module tests]]
   * [[Listing active certs]]
   * [[How to upgrade python version on an Odoo Server]]
+  * [[Match between Easy My Coop releases and Pypi versions]]
 
 ## Discourse
 * [[Discourse Management]]
