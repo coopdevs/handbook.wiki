@@ -1,4 +1,4 @@
-# 12.0-2022-04-19.00
+## 12.0-2022-04-19.00
 odoo12_addon_easy_my_coop_api-12.0.0.0.1.99.dev60
 
 odoo12_addon_easy_my_coop_api_logs-12.0.0.0.1.99.dev1
@@ -42,3 +42,11 @@ odoo12_addon_partner_age-12.0.2.0.0.99.dev6
 odoo12_addon_theme_light-12.0.1.0.0.99.dev10
 
 odoo12_addon_website_recaptcha_reloaded-12.0.0.0.1.99.dev8
+
+
+## 12.0-2022-04-26.00
+odoo12-addon-beesdoo-shift==12.0.1.1.0.99.dev24
+
+odoo12-addon-beesdoo-pos==12.0.1.2.0.99.dev20
+
+odoo12-addon-beesdoo-print-label==12.0.1.1.1.99.dev8
