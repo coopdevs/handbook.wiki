@@ -1,9 +1,15 @@
----
-**ATENCIÓ**
-
-Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home
 
 ---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
+
+
+
 
 
 Welcome to the Coopdevs Handbook wiki!
