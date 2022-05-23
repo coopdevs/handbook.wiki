@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 In order to upgrade the python version it is necessary to remove the current version from the server.  
 You can find the installed python version in the following path ```cd /home/odoo/pyenv/versions/```.  
 Remove all the versions including *odoo*.
