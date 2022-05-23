@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 L'objectiu d'aquest tutorial és de configurar tot el necessari perquè una aplicació pugui enviar correus des d'un subdomini contractat a cdmon. Al final hem fet servir el correu amb domini en comptes de subdomini, així que pot ser que falti algun pas dins de cdmon. Ara bé, aquesta documentació funciona per a configurar-lo per a nous dominis.
 
 ## Arquitectura del correu electrònic
