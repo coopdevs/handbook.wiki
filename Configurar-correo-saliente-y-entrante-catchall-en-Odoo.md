@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 ## Correo saliente
 
 * Ajustes > Técnico > Correo electrónico > Ajustes de correo saliente: Configurar cuenta SMTP
