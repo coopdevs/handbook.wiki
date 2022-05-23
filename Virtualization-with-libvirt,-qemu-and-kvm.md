@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 ## Goal
 To make that creating virtual machines in qemu is almost as easy as [devenv project](https://github.com/coopdevs/devenv/) does with linux containers.
 
