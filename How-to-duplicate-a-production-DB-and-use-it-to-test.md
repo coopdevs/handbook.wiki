@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 ## How to duplicate a production DB and use it to test
 Some time you need to test something on a DB with production data. Generally, our setup already creates two DBs, one for production and one for test. With this guide you'll be able to duplicate the production DB and use it for test purposes.
 
