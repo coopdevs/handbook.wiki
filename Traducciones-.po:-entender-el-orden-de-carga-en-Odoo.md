@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 El código que muestra la jerarquía de carga de los .po está en odoo/addons/base/models/ir_translation.py
 
 ![image](https://user-images.githubusercontent.com/56868560/112803134-42b92200-9073-11eb-9651-c7b2e99ba596.png)
