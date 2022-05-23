@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 A continuació es descriuen els passos per incorporar a un nou treballador a la dinàmica de treball. El que en anglès s'anomena com _Onboarding_. Sí, la nostra professió comporta un clar biax anglosaxó.
 
 ## Índex
