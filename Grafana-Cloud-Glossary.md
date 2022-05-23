@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 ## Metric name
 
 [metric name](https://prometheus.io/docs/concepts/data_model/#metric-names-and-labels) refers to a measured feature of the system such as *node_cpu_guest_seconds_total*.
