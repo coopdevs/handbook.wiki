@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 ## 12.0-2022-04-19.00
 odoo12_addon_easy_my_coop_api-12.0.0.0.1.99.dev60
 
