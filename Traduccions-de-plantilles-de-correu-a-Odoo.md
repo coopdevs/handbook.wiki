@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 Des d'un compte d'admin, anem a Configuració > Tècnic > Correu electrònic / Plantilles
 
 Des d'allà podem escriure el filtre segons a què apliquen les plantilles. Per exemple, a correus relacionats amb "Factura".
