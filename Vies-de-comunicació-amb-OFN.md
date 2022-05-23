@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 Degut al creixement del projecte s'ha hagut de sistematitzar la manera com els administradors d'instàncies es comuniquen amb l'equip global, especialment a través del xat.
 
 Al document [Communication and Information Practices](https://docs.google.com/document/d/19jFlSJLUX4F5rj4EGgFf5C97HZGUv5RkND_2HgNOuhM/edit?usp=sharing) s'explica tota la informació, guies, fòrum i canals de xat disponibles on trobar informació o comunicar-se. 
