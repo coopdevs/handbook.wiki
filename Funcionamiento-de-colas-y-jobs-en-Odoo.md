@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 > Esta pagina sale de una tarea de investigar el funcionamiento de las colas en Odoo. También hay algunas sugerencias de como podemos monitorear estas colas.
 
 ## Funcion del Queue Job
