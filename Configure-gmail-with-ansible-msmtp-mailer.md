@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 1. First encrypt your email, user and password using `ansible-vault` [see wiki link](https://github.com/coopdevs/handbook/wiki/Ansible-vault). In example, the resulting vars can be named as this:
 ```
 smtp_account_gmail_from: !vault |
