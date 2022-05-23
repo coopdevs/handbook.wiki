@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 # Secure TCP/IP Connections with SSL
 
 One requirement in some projects is to expose the database to read the clients of them. The client need a URL, User and Password to access to our DB.
