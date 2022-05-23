@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 Les sessions de retrospectiva es realitzen quinzenalment i serveixen per valorar com s'està desenvolupant la feina, com se sent l'equip, quina és la seva motivació o si s'estan complint amb els objectius marcats i treure conclusions sobre quines coses cal millorar, quines canviar, quines mantenir, etcètera. Són sessions àgils, dinàmiques i breus. Per preparar una sessió de retrospectiva hi ha un seguit de coses que cal tenir en compte; a continuació s'explica com les organitzem:
 
 ## Calendaritzar les sessions
