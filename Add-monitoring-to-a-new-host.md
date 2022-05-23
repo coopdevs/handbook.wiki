@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 Before start with the process read installation instructions on monitor-provision and set it up
 ## blackbox alert
 - edit prometheus.yml in inventory/host_vars/monitor.coopdevs.org
