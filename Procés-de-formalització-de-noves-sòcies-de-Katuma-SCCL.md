@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 # Revisar nous formularis d'adhesió de sòcies
 
 Com que els formularis de sol·licitud d'adhesió de noves sòcies a la cooperativa és un procés online i automatitzat, s'ha de dur un seguiment de les sol·licituds que arriben. Un cop per setmana (divendres), revisar si hi ha hagut nous formularis d'adhesió a través del compte de LimeSurvey.
