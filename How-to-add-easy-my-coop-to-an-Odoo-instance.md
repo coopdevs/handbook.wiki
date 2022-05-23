@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 ## Intro
 
 _Easy my coop_ is a set of Odoo modules that help a cooperative to manage cooperator subscriptions and all the cooperative business processes. A very interesting module from this family is `easy_my_coop_website`, that uses the odoo `website` module to open a webpage where people can ask to join the consumer cooperative by providing data and buying a certain amount of shares.
