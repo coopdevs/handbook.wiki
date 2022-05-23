@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 ## Advertències
 
 1. Caixa d'Enginyers només accepta el fitxer XML SEPA d'una categoria: proveïdors (SUPP), nomines (SALA), etc. Si posem pagaments de diferents categories al mateix Payment Order, Caixa d'Enginyers no ens permetrà processar el fitxer. Per això tenim dos Payment Orders per mes: un de proveïdors i un altre de nòmines.
