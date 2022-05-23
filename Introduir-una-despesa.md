@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 Entra al [Odoo de Coopdevs](https://odoo.coopdevs.org)
 
 :warning: _Assegurat a quina organització estás Associació o Cooperativa_ :warning:
