@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 # PostgreSQL Tuning Configuration Tools
 
 Hemos encontrado algunas herramientas utiles para configurar tu servidor de PostgreSQL como lo necesites, dependiendo de las necesitades de tu App:
