@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 ## Context
 
 We already learned [[how to add prometheus alerts at Grafana|Adding-alerts-in-Grafana]]. However, we had only tested for Prometheus data sources, and we want them also for logs.
