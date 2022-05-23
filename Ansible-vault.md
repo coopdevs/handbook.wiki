@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 ### Encrypt a new key
 To add a new encrypted key to a file: execute the following command, copy the output and paste it into the file.
 ```sh
