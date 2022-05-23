@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 ## Necessitat
 
 Alguns mòduls no tenen traducció al català o ni al castellà, per a pantalles que faran servir els nostres usuaris. Volem que ho puguin fer en la seva llengua amb la mínima fricció. També pot ser que existeixin traduccions però que alguns termes siguin molt confusos. El procediment és el mateix.
