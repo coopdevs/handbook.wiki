@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 ## ¿Qué es pyenv?
 Una herramienta con licencia MIT enfocada a la administración de múltiples versiones de Python en sistemas Linux. 
 El proyecto fue *forkeado* de [rbenv](https://github.com/rbenv/rbenv) y [ruby-build](https://github.com/rbenv/ruby-build).
