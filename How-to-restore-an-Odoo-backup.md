@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 # Using prepared playbooks (recommended)
 
 If you have access to the inventory of the odoo instance you want to restore, you can use the [restore playbook of odoo-provisioning](https://gitlab.com/coopdevs/odoo-provisioning#restoreyml). For more details, visit [restore playbook of backups-role](https://github.com/coopdevs/backups_role#playbook-to-restore-a-backup-to-the-controller).
