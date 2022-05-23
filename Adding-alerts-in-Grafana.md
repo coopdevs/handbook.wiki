@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 Grafana alerts are attached to dashboard panels so to get notified on a particular scenario you'll have to have a graph for it first. That can only be done through the UI.
 
 ## Alert
