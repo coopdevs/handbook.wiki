@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 ## Pla d'acollida
 
 Per cada treballadora que comenci a treballar amb nosaltres necessitem tenir un document: pla d'acollida, que inclogui:
