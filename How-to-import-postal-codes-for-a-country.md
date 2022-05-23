@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 ## Process for Odoo 12 and 13
 
 This is also described at the "module info" webpage of "Base Location Geonames Import" and the module's [README](https://github.com/OCA/partner-contact/blob/12.0/base_location_geonames_import/README.rst#usage)
