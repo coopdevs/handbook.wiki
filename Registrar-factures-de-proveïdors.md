@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 ## Tenim creat el proveïdor?
 Igual que en el cas de venda, ens hem d'assegurar que existeix el proveïdor, en cas contrari [introduir les dades](https://github.com/coopdevs/handbook/wiki/Emetre-una-factura-de-venda#tenim-creat-el-client) com ho faríem per client.  
 
