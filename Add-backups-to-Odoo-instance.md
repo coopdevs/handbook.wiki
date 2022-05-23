@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 ## Add backups to an Odoo instance
 
 1. Create a new bucket in Backblaze
