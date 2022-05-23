@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 ## Eliminar límit d'organitzacions
 
 Tal com s'especifica a la [pàgina de quotes](http://katuma.org/pricing.html) tots els trams inclouen "Opció de gestionar perfils addicionals il·limitats" de manera que hem d'eliminar la restricció sempre que un usuari ens ho demani.
