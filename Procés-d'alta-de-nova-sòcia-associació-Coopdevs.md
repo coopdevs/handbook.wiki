@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 ## Sol·licitud d'alta de nova sòcia
 Quan una persona sol·licita formar part com a sòcia de l'associació Coopdevs seguirem el següent procès.
 
