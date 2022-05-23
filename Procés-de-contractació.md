@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 Publiquem les ofertes de feina al mòdul "Procés de selecció" a Odoo
 
 Això fa que apareguin publicades les ofertes a la Web de Coopdevs https://odoo12.coopdevs.org/jobs i rebem les candidatures a Odoo
