@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 ## Problem
 An admin can accidentally remove their own permissions and there is no config entry to revert it. It's either GUI or database.
 
