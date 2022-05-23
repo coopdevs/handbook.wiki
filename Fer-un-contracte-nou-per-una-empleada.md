@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 ## Passos a seguir
 1. Concretar amb la nova empleada les [condicions](https://github.com/coopdevs/handbook/wiki/Fer-un-contracte-nou-per-una-empleada#detalls-del-contracte) del contracte
 2. Demanar les [dades personals](https://github.com/coopdevs/handbook/wiki/Fer-un-contracte-nou-per-una-empleada#dades-de-la-persona-empleada)
