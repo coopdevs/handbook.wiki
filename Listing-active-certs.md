@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
  ## List active certs issued for CoopDevs
 
 We can get a list of SSL certificates issued for coopdevs' domains abusing the Certificate Transparency logs:  
