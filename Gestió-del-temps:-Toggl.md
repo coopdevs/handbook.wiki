@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 Per tenir control sobre el temps de treball que ens porti a ser més eficients, a saber quants esforços de dediquem a cada tasca, utilitzem l'aplicació [Toggl](www.toggl.com).
 
 ## Crear-se un compte i unir-se al projecte
