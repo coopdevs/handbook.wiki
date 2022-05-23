@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 ## ¿Qué es y cómo funciona?
 Es un script bash para crear y manejar entornos de desarrollo utilizando contenedores linux LXC privilegiados.
 
