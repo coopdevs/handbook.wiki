@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 This is the systems part of welcoming a new organization to a multi-db odoo. For them to have "their own Odoo", we will add a new database to the Ansible inventory of the multi-db Odoo instance that will host them.
 
 The following sections are adapted from the [Merge Request template to add a new DB at processos.org](https://gitlab.com/coopdevs/odoo-processos-inventory/blob/master/.gitlab/merge_request_templates/modify-dbs.md)
