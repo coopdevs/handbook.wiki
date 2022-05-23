@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 Hot links:
 * [Grafana cloud account dashboard](https://grafana.com/orgs/coopdevs/): Manage API keys, members, payment, enable/disable data sources, etc.
 * [Grafana instance](https://coopdevs.grafana.net/): Actual grafana site.
