@@ -1,3 +1,11 @@
+---
+
+| :warning: **ATENCIÓ**          |
+|:---------------------------|
+| Aquest handbook està descontinuat. La nova adreça és: https://handbook.coopdevs.org/ca/home       |
+
+
+---
 Per a configurar SMTP d'Odoo amb un compte de Gmail hem de tenir en compte que Google posa alguna limitació a l'ús de trameses que podrien, en algun cas dificultar l'ús d'aquest servei. 
 Cal anar a la configuració del compte de google i a la secció de Seguretat->Inici de sessió
 
